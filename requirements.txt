@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+boto3
+jinja2
+python-multipart
+python-dotenv
